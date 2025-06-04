@@ -114,6 +114,7 @@ export async function POST(req) {
 
 
 
+
 // File: app/generate-logo/page.jsx
 "use client";
 
@@ -121,7 +122,8 @@ import React, { useContext, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { UserDetailContext } from "../_context/UserDetailContext";
 import Lookup from "../_data/Lookup";
-import Prompt from "../_data/Prompt";
+//import Prompt from "../_data/Prompt";
+import { LOGO_PROMPT } from "@/utils/prompts";
 import axios from "axios";
 import Image from "next/image";
 import {
@@ -147,7 +149,7 @@ export default function GenerateLogoClient() {
 
   // 3) Grab “type” from query string:
   const searchParams = useSearchParams();
-  const modelType = searchParams.get("type");
+  const modelType = searchParams.get("type") || "Free";
 
   // ────────────────────────────────────────────────────────────────────────────
   // On mount & whenever userDetail changes, pull “logoFormData” from localStorage
@@ -210,7 +212,7 @@ export default function GenerateLogoClient() {
     setLoading(true);
 
     // 3) Build the prompt from those five fields
-    const PROMPT = Prompt.LOGO_PROMPT
+    const PROMPT = LOGO_PROMPT
       .replace("{logoTitle}", formData.title)
       .replace("{logoDesc}", formData.desc)
       .replace("{logoColor}", formData.palette)
