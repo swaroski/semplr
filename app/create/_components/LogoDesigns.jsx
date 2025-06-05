@@ -32,9 +32,10 @@ function LogoDesigns({ onHandleInputChange, formData }) {
               <Image
                 src={design.image}
                 alt={design.title}
-                layout="fill" // Makes the image cover the parent container
-                objectFit="contain" // Ensures the entire image is visible
-                className="rounded-xl" // Makes the logos circular
+                fill // replaces layout="fill"
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 300px"
+                style={{ objectFit: 'contain' }}
+                className="rounded-xl"
               />
             </div>
 
