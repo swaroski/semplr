@@ -109,7 +109,7 @@ export async function POST(req: Request) {
 
 
 
-
+//app/api/webhook/clerk/route.ts 
 import { Webhook } from 'svix'  // Import the Webhook from svix
 import { headers } from 'next/headers'  // Make sure to import the headers from next/headers
 import AWS from 'aws-sdk'
