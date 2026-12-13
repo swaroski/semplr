@@ -78,4 +78,40 @@ Semplr also provides educational calculators, wage and tuition comparisons, trad
 
 Suggestions for new exams, schools, credentials, visa programs and factual corrections are welcome. Include the relevant Semplr URL, official source, jurisdiction and date of verification. Do not submit confidential exam questions, personal data or copyrighted materials without authorization.
 
-**Explore Semplr:** [Practice exams](https://semplr.com) · [Education directory](https://semplr.com/directory/) · [Visa directory](https://semplr.com/visas/)
+## Explore Semplr
+
+### Core resources
+
+- [Practice exams](https://semplr.com/)
+- [Education directory](https://semplr.com/directory/)
+- [Visa directory](https://semplr.com/visas/)
+- [Interview questions](https://semplr.com/interview-questions/)
+- [Test centres](https://semplr.com/test-centres/)
+
+### US training and careers
+
+- [Trade schools](https://semplr.com/trade-schools/)
+- [CDL schools](https://semplr.com/cdl-schools/)
+- [Aviation schools](https://semplr.com/aviation-schools/)
+- [Apprenticeships](https://semplr.com/apprenticeships/)
+- [OSHA safety training](https://semplr.com/safety-training/)
+- [Training funding](https://semplr.com/funding/)
+- [Licensing paths](https://semplr.com/licensing/)
+- [Certifications](https://semplr.com/certifications/)
+- [Careers and salaries](https://semplr.com/careers/)
+
+### International colleges and training
+
+- [Canada](https://semplr.com/colleges/canada/)
+- [United Kingdom](https://semplr.com/colleges/united-kingdom/)
+- [Ireland](https://semplr.com/colleges/ireland/)
+- [Australia](https://semplr.com/colleges/australia/)
+- [New Zealand](https://semplr.com/colleges/new-zealand/)
+
+### Research and tools
+
+- [Free calculators](https://semplr.com/tools/)
+- [Exam pass rates](https://semplr.com/reports/exam-pass-rates/)
+- [Trade school cost by state](https://semplr.com/reports/trade-school-cost-by-state/)
+- [Trade school costs and earnings](https://semplr.com/reports/trade-school-costs-and-earnings/)
+- [Trade wages by state](https://semplr.com/reports/trade-wages-by-state/)
