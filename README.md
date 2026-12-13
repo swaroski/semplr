@@ -25,23 +25,9 @@ Website snapshot from December 13, 2026; totals may change.
 | Countries covered by exams | 21 |
 | Visa and residence pathways, including closed programs | 111 |
 
-## Contents
-
-- [Exam preparation](#exam-preparation)
-- [Education and vocational training](#education-and-vocational-training)
-- [Professional certifications and licensing](#professional-certifications-and-licensing)
-- [Careers and salaries](#careers-and-salaries)
-- [International education](#international-education)
-- [Visa and residency directory](#visa-and-residency-directory)
-- [Calculators and research](#calculators-and-research)
-- [Accuracy and contributions](#accuracy-and-contributions)
-- [Development documentation](#development-documentation)
-
 ## Exam preparation
 
 Explore [Semplr's practice exams](https://semplr.com) for professional, academic and vocational qualifications. Subjects include information technology, cloud computing, cybersecurity, healthcare, finance, insurance, skilled trades, transportation and other licensing examinations. Practice questions and explanations help learners identify gaps before sitting official examinations.
-
-Semplr is an independent preparation resource, not an official examination authority. Consult the relevant exam provider for current objectives, registration and eligibility.
 
 ## Education and vocational training
 
@@ -53,15 +39,13 @@ The [Semplr education directory](https://semplr.com/directory/) connects prospec
 - Technical and career-oriented education.
 - School comparisons, program information, tuition and potential earnings where available.
 
-Start with the directory to find available filters, locations and program categories. Confirm admission requirements, tuition, accreditation and program availability directly with the institution.
-
 ## Professional certifications and licensing
 
 Explore certification and licensing pathways through the [education directory](https://semplr.com/directory/). Compare training requirements, relevant examinations, professional credentials and occupation-specific requirements. Credentials and licensing rules vary by jurisdiction; official regulators and certifying bodies remain authoritative.
 
 ## Careers and salaries
 
-Discover occupations and training pathways, compare educational requirements, and explore wage and employment information where available. Published earnings are indicative, not guaranteed outcomes. Consider local labour market conditions, experience and qualification requirements.
+Discover occupations and training pathways, compare educational requirements, and explore wage and employment information where available.
 
 ## International education
 
@@ -94,63 +78,4 @@ Semplr also provides educational calculators, wage and tuition comparisons, trad
 
 Suggestions for new exams, schools, credentials, visa programs and factual corrections are welcome. Include the relevant Semplr URL, official source, jurisdiction and date of verification. Do not submit confidential exam questions, personal data or copyrighted materials without authorization.
 
-Website content and third-party data remain subject to their respective rights and terms. This README does not grant a blanket license to redistribute application code or question banks.
-
-## Development documentation
-
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
-
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
-
-
-To test stripe payments on localhost do the following: 
-```
-ngrok http 3000
-``` 
-
-this will start the server and you will get a You’re Hitting localhost:3000 Instead of the Ngrok Domain
-https://be25-174-92-53-198.ngrok-free.app 
-
-Add the following endpoint to stripe webhook endpoint
-```
-https://be25-174-92-53-198.ngrok-free.app/api/stripe/webhook
-```
-
-grab the signing secret and paste it under 
-STRIPE_WEBHOOK_SECRET
-
-then test stripe payments
+**Explore Semplr:** [Practice exams](https://semplr.com) · [Education directory](https://semplr.com/directory/) · [Visa directory](https://semplr.com/visas/)
